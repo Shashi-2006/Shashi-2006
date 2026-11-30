@@ -17,6 +17,7 @@
 <img src="https://komarev.com/ghpvc/?username=Shashi-2006&label=Profile%20views&color=7aa2f7&style=for-the-badge" alt="Profile views" />
 <a href="https://github.com/Shashi-2006?tab=followers"><img src="https://img.shields.io/github/followers/Shashi-2006?label=Followers&style=for-the-badge&color=bb9af7" alt="Followers" /></a>
 <a href="https://github.com/Shashi-2006?tab=repositories"><img src="https://img.shields.io/badge/Open%20to-Internships-9ece6a?style=for-the-badge" alt="Open to internships" /></a>
+<a href="https://shashi-2006.github.io/"><img src="https://img.shields.io/badge/Portfolio-shashi--2006.github.io-7aa2f7?style=for-the-badge" alt="Portfolio" /></a>
 
 </div>
 
@@ -64,35 +65,6 @@ philosophy: "Build things that are genuinely useful — and ship them."
 
 ---
 
-### 📊 GitHub Stats — Live & Auto-Updating
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Shashi-2006&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shashi-2006&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com/?user=Shashi-2006&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Shashi-2006&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="Activity Graph" />
-
-</div>
-
----
-
-### 🏆 Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Shashi-2006&theme=tokyonight&no-frame=true&row=1&column=7&margin-w=12" alt="Trophies" />
-
-</div>
-
----
-
 ### 🚀 Featured Work
 
 <div align="center">
@@ -110,22 +82,6 @@ philosophy: "Build things that are genuinely useful — and ship them."
 | **InvoiceKit** | SaaS invoicing app — builder, dashboard, billing & admin, built deploy-ready with a full security checklist | Web · SaaS |
 | **eSim Tool Manager** | FOSSEE Winter Internship '26 screening task — Python CLI Automated Tool Manager with tests | Python · CLI |
 | **NirveonX Master App** | New bare React Native 0.77 education app (Phase 0) — navigation, state & API architecture with a 3-intern team | React Native |
-
----
-
-### 🐍 Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shashi-2006/Shashi-2006/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Shashi-2006/Shashi-2006/output/github-contribution-grid-snake.svg" />
-  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/Shashi-2006/Shashi-2006/output/github-contribution-grid-snake-dark.svg" width="95%" />
-</picture>
-
-<sub>Snake regenerates automatically every 12 hours via GitHub Actions.</sub>
-
-</div>
 
 ---
 
