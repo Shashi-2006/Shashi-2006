@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:7aa2f7,100:bb9af7&height=180&section=header&text=Shashwat%20Sharma&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=B.Tech%20CSE%20%40%20VIT%20Vellore%20%7C%20Builder%20%7C%20App%20Developer&descSize=16&descAlignY=55&animation=fadeIn" width="100%" alt="Shashwat Sharma" />
+<img src="https://raw.githubusercontent.com/Shashi-2006/Shashi-2006/main/assets/profile-banner-dark.svg" width="100%" alt="Shashwat Sharma" />
 
 <a href="https://github.com/Shashi-2006">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=7AA2F7&center=true&vCenter=true&width=700&lines=B.Tech+CSE+%40+VIT+Vellore+%2729;App+Developer+Intern+%40+NirveonX;SDE+%7C+Mobile+%7C+Full-Stack+Intern;Building+with+React+Native+%26+Flutter;Exploring+AI+%2B+Cybersecurity" alt="Typing SVG" />
@@ -106,7 +106,7 @@ philosophy: "Build things that are genuinely useful — and ship them."
 | Project | What it is | Stack |
 |---|---|---|
 | **Self-Improvement App** | Gamified discipline app — daily tasks in time windows, end-of-day feedback, weekly analysis, friends leaderboard | Flutter · Dart · Firebase |
-| **RolePacket** | Tailors every job application to the role — resume ↔ JD match score, tailored pack & shareable score card | Next.js · AI |
+| **[Inventory Management System](https://shashi-2006.github.io/inventory-demo/)** | Full-stack inventory system built at HEMRL, DRDO — batch tracking, stock issues, dashboard analytics, secure sign-in · [Instant Demo](https://shashi-2006.github.io/inventory-demo/) · [Live Demo](https://inventory-management-software-74wp.onrender.com/) | Flask · Python · SQL |
 | **InvoiceKit** | SaaS invoicing app — builder, dashboard, billing & admin, built deploy-ready with a full security checklist | Web · SaaS |
 | **eSim Tool Manager** | FOSSEE Winter Internship '26 screening task — Python CLI Automated Tool Manager with tests | Python · CLI |
 | **NirveonX Master App** | New bare React Native 0.77 education app (Phase 0) — navigation, state & API architecture with a 3-intern team | React Native |
@@ -133,7 +133,7 @@ philosophy: "Build things that are genuinely useful — and ship them."
 
 - 📚 **Semester:** Models of Computation · Software Engineering · AI/ML · Data Science · Full Stack Development
 - 💼 **Internship hunt:** SDE / Mobile roles — remote during semester, on-site for summer
-- 🏗️ **Building:** Discipline App v1 in Flutter, one project at a time, shipped properly
+- 🏗️ **Building:** Discipline App v1 in Flutter — built, 54 tests passing, demo going live
 - 🎪 **ADG VIT:** Running sponsorship & gameplay for *The Shadow District* at Riviera '27
 
 <div align="center">
@@ -144,6 +144,7 @@ philosophy: "Build things that are genuinely useful — and ship them."
 
 **Let's build something useful together — my GitHub is the best place to start.**
 
+<a href="https://shashi-2006.github.io/"><img src="https://img.shields.io/badge/Portfolio-shashi--2006.github.io-7aa2f7?style=for-the-badge" alt="Portfolio" /></a>
 <a href="https://github.com/Shashi-2006"><img src="https://img.shields.io/badge/GitHub-Shashi--2006-1a1b27?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
 </div>
