@@ -1,5 +1,5 @@
 <!-- ══════════════════════════════════════════════════════════════ -->
-<!--  Shashwat Sharma — Dynamic GitHub Profile                      -->
+<!--  Shashwat Sharma - Dynamic GitHub Profile                      -->
 <!--  Theme: Tokyo Night • Auto-updates via GitHub Actions          -->
 <!--  Inspired by top profiles: anuraghazra, Platane, DenverCoder1  -->
 <!-- ══════════════════════════════════════════════════════════════ -->
@@ -7,6 +7,13 @@
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/Shashi-2006/Shashi-2006/main/assets/profile-banner-dark.svg" width="100%" alt="Shashwat Sharma" />
+
+<table>
+  <tr>
+    <td><img src="https://raw.githubusercontent.com/Shashi-2006/Shashi-2006/main/assets/statement-card-1.svg" width="100%" alt="Ideas are cheap. Shipped products are not." /></td>
+    <td><img src="https://raw.githubusercontent.com/Shashi-2006/Shashi-2006/main/assets/statement-card-2.svg" width="100%" alt="Find the flaw. Before your users do." /></td>
+  </tr>
+</table>
 
 <a href="https://github.com/Shashi-2006">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=7AA2F7&center=true&vCenter=true&width=700&lines=B.Tech+CSE+%40+VIT+Vellore+%2729;App+Developer+Intern+%40+NirveonX;SDE+%7C+Mobile+%7C+Full-Stack+Intern;Building+with+React+Native+%26+Flutter;Exploring+AI+%2B+Cybersecurity" alt="Typing SVG" />
@@ -28,19 +35,19 @@
 ```yaml
 name: Shashwat Sharma
 based_in: Pune / Vellore, India
-education: B.Tech CSE, VIT Vellore (2025–2029)
-currently: App Developer Intern @ NirveonX Omnicare — React Native
-previously: Software Development Intern @ HEMRL, DRDO Pune — Flask / Python
-club: Junior Core Member, ADG VIT — POC, The Shadow District @ Riviera '27
+education: B.Tech CSE, VIT Vellore (2025-2029)
+currently: App Developer Intern @ NirveonX Omnicare - React Native
+previously: Software Development Intern @ HEMRL, DRDO Pune - Flask / Python
+club: Junior Core Member, ADG VIT - POC, The Shadow District @ Riviera '27
 focus: [ Mobile Apps, Full-Stack, Product Building ]
 exploring: [ AI / ML, Cybersecurity, Open Source / GSoC ]
 looking_for: SDE / Mobile / Full-Stack Internships
-philosophy: "Build things that are genuinely useful — and ship them."
+philosophy: "Build things that are genuinely useful - and ship them."
 ```
 
-- 🔭 Building a **gamified Self-Improvement / Discipline App** (Flutter + Firebase) — tasks as a game, streaks, weekly analysis & leaderboards
+- 🔭 Building a **gamified Self-Improvement / Discipline App** (Flutter + Firebase) - tasks as a game, streaks, weekly analysis & leaderboards
 - 🌱 Currently levelling up on **DSA, AI/ML and Cybersecurity** through projects
-- 💡 I like both **building products and finding flaws** in them — maths, puzzles & problem-solving are my thing
+- 💡 I like both **building products and finding flaws** in them - maths, puzzles & problem-solving are my thing
 - 🎯 Goal: build products people actually use, and keep shipping while I learn
 
 ---
@@ -77,17 +84,18 @@ philosophy: "Build things that are genuinely useful — and ship them."
 
 | Project | What it is | Stack |
 |---|---|---|
-| **Self-Improvement App** | Gamified discipline app — daily tasks in time windows, end-of-day feedback, weekly analysis, friends leaderboard | Flutter · Dart · Firebase |
-| **[Inventory Management System](https://shashi-2006.github.io/inventory-demo/)** | Full-stack inventory system built at HEMRL, DRDO — batch tracking, stock issues, dashboard analytics, secure sign-in · [Instant Demo](https://shashi-2006.github.io/inventory-demo/) · [Live Demo](https://inventory-management-software-74wp.onrender.com/) | Flask · Python · SQL |
-| **InvoiceKit** | SaaS invoicing app — builder, dashboard, billing & admin, built deploy-ready with a full security checklist | Web · SaaS |
-| **eSim Tool Manager** | FOSSEE Winter Internship '26 screening task — Python CLI Automated Tool Manager with tests | Python · CLI |
-| **NirveonX Master App** | New bare React Native 0.77 education app (Phase 0) — navigation, state & API architecture with a 3-intern team | React Native |
+| **Self-Improvement App** | Gamified discipline app - daily tasks in time windows, end-of-day feedback, weekly analysis, friends leaderboard | Flutter · Dart · Firebase |
+| **[Bol-Khata](https://github.com/Shashi-2006/bol-khata)** | Voice-first bookkeeping app for kirana shops - speak a sale in Hindi or Hinglish and the app keeps the books, no typing | JavaScript · Web Speech API |
+| **[Inventory Management System](https://shashi-2006.github.io/inventory-demo/)** | Full-stack inventory system built at HEMRL, DRDO - batch tracking, stock issues, dashboard analytics, secure sign-in · [Instant Demo](https://shashi-2006.github.io/inventory-demo/) · [Live Demo](https://inventory-management-software-74wp.onrender.com/) | Flask · Python · SQL |
+| **InvoiceKit** | SaaS invoicing app - builder, dashboard, billing & admin, built deploy-ready with a full security checklist | Web · SaaS |
+| **eSim Tool Manager** | FOSSEE Winter Internship '26 screening task - Python CLI Automated Tool Manager with tests | Python · CLI |
+| **NirveonX Master App** | New bare React Native 0.77 education app (Phase 0) - navigation, state & API architecture with a 3-intern team | React Native |
 
 ---
 
 ### 📈 What I'm Doing Now
 
 - 📚 **Semester:** Models of Computation · Software Engineering · AI/ML · Data Science · Full Stack Development
-- 💼 **Internship hunt:** SDE / Mobile roles — remote during semester, on-site for summer
-- 🏗️ **Building:** Discipline App v1 in Flutter — built, 54 tests passing, demo going live
+- 💼 **Internship hunt:** SDE / Mobile roles - remote during semester, on-site for summer
+- 🏗️ **Building:** Discipline App v1 in Flutter - built, 54 tests passing, demo going live
 - 🎪 **ADG VIT:** Running sponsorship & gameplay for *The Shadow District* at Riviera '27
